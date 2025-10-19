@@ -1,0 +1,483 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Панель управления | Технополис Москва</title>
+<link rel="icon" type="image/x-icon" href="/static/favicon.ico">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/feather-icons"></script>
+    <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: {
+                            DEFAULT: '#D00E46',
+                            100: '#FFE5ED',
+                            200: '#FFB2C9',
+                            300: '#FF7FA5',
+                            400: '#FF4C81',
+                            500: '#D00E46',
+                            600: '#A60B37',
+                            700: '#7D0829',
+                            800: '#53051B',
+                            900: '#2A030D',
+                        },
+                        secondary: {
+                            DEFAULT: '#4D4D4F',
+                            100: '#F2F2F2',
+                            200: '#D9D9D9',
+                            300: '#BFBFBF',
+                            400: '#A6A6A6',
+                            500: '#4D4D4F',
+                            600: '#3D3D3F',
+                            700: '#2E2E2F',
+                            800: '#1F1F1F',
+                            900: '#0F0F0F',
+                        },
+                        accent: {
+                            DEFAULT: '#FFFFFF',
+                            100: '#FFFFFF',
+                            200: '#FFFFFF',
+                            300: '#FFFFFF',
+                            400: '#FFFFFF',
+                            500: '#FFFFFF',
+                            600: '#E6E6E6',
+                            700: '#CCCCCC',
+                            800: '#B3B3B3',
+                            900: '#999999',
+                        }
+},
+                    fontFamily: {
+                        'tt-moscow': ['"TT Moscow"', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        @font-face {
+            font-family: 'TT Moscow';
+            src: url('https://fonts.cdnfonts.com/css/tt-moscow');
+            font-weight: 300;
+            font-style: normal;
+        }
+        @font-face {
+            font-family: 'TT Moscow';
+            src: url('https://fonts.cdnfonts.com/css/tt-moscow');
+            font-weight: 400;
+            font-style: normal;
+        }
+        @font-face {
+            font-family: 'TT Moscow';
+            src: url('https://fonts.cdnfonts.com/css/tt-moscow');
+            font-weight: 700;
+            font-style: normal;
+        }
+        body {
+            font-family: 'TT Moscow', sans-serif;
+        }
+        .logo-dots {
+            background-image: radial-gradient(circle, currentColor 1px, transparent 1px);
+            background-size: 8px 8px;
+        }
+        .sidebar {
+            transition: all 0.3s ease;
+        }
+        .sidebar.collapsed {
+            width: 5rem;
+        }
+        .sidebar.collapsed .sidebar-text {
+            display: none;
+        }
+        .sidebar.collapsed .sidebar-icon {
+            margin-right: 0;
+        }
+        .main-content {
+            transition: all 0.3s ease;
+        }
+        .sidebar.collapsed + .main-content {
+            margin-left: 5rem;
+        }
+    </style>
+</head>
+<body class="bg-gray-50">
+    <div class="flex h-screen">
+        <!-- Sidebar -->
+        <div class="sidebar bg-white shadow-md w-64 flex-shrink-0">
+            <div class="p-4 border-b border-gray-200">
+                <div class="flex items-center">
+                    <img src="file:///C:/Users/nelliot/Downloads/2025-10-18_20-48-42.png" alt="Logo" class="h-8 w-auto mr-2">
+<span class="text-xl font-bold text-secondary-500"></span>
+</div>
+            </div>
+            <div class="p-4">
+                <div class="mb-8">
+                    <div class="flex items-center p-2 rounded-lg bg-primary-50">
+                        <img class="h-10 w-10 rounded-full" src="http://static.photos/people/200x200/7" alt="User photo">
+                        <div class="ml-3 sidebar-text">
+                            <p class="text-sm font-medium text-gray-900">Наташа Соло</p>
+                            <p class="text-xs text-gray-500">HR Manager</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <nav class="space-y-1">
+                    <a href="#" class="bg-primary-50 text-primary-700 group flex items-center px-3 py-2 text-sm font-medium rounded-md">
+                        <i data-feather="home" class="sidebar-icon text-primary-500 flex-shrink-0 -ml-1 mr-3 h-5 w-5"></i>
+                        <span class="sidebar-text">Панель управления</span>
+</a>
+                    <a href="#" class="text-gray-600 hover:bg-gray-50 hover:text-gray-900 group flex items-center px-3 py-2 text-sm font-medium rounded-md">
+                        <i data-feather="briefcase" class="sidebar-icon text-gray-400 group-hover:text-gray-500 flex-shrink-0 -ml-1 mr-3 h-5 w-5"></i>
+                        <span class="sidebar-text">Мои стажировки</span>
+</a>
+                    <a href="#" class="text-gray-600 hover:bg-gray-50 hover:text-gray-900 group flex items-center px-3 py-2 text-sm font-medium rounded-md">
+                        <i data-feather="users" class="sidebar-icon text-gray-400 group-hover:text-gray-500 flex-shrink-0 -ml-1 mr-3 h-5 w-5"></i>
+                        <span class="sidebar-text">Кандидаты</span>
+</a>
+                    <a href="#" class="text-gray-600 hover:bg-gray-50 hover:text-gray-900 group flex items-center px-3 py-2 text-sm font-medium rounded-md">
+                        <i data-feather="file-text" class="sidebar-icon text-gray-400 group-hover:text-gray-500 flex-shrink-0 -ml-1 mr-3 h-5 w-5"></i>
+                        <span class="sidebar-text">База резюме</span>
+</a>
+                    <a href="#" class="text-gray-600 hover:bg-gray-50 hover:text-gray-900 group flex items-center px-3 py-2 text-sm font-medium rounded-md">
+                        <i data-feather="message-square" class="sidebar-icon text-gray-400 group-hover:text-gray-500 flex-shrink-0 -ml-1 mr-3 h-5 w-5"></i>
+                        <span class="sidebar-text">Сообщения</span>
+</a>
+                    <a href="#" class="text-gray-600 hover:bg-gray-50 hover:text-gray-900 group flex items-center px-3 py-2 text-sm font-medium rounded-md">
+                        <i data-feather="settings" class="sidebar-icon text-gray-400 group-hover:text-gray-500 flex-shrink-0 -ml-1 mr-3 h-5 w-5"></i>
+                        <span class="sidebar-text">Настройки</span>
+</a>
+                </nav>
+            </div>
+            <div class="absolute bottom-0 left-0 right-0 p-4 border-t border-gray-200">
+                    <a href="#" class="text-gray-600 hover:text-gray-900 group flex items-center px-3 py-2 text-sm font-medium rounded-md">
+                        <i data-feather="log-out" class="sidebar-icon text-gray-400 group-hover:text-gray-500 flex-shrink-0 -ml-1 mr-3 h-5 w-5"></i>
+                        <span class="sidebar-text">Выйти</span>
+</a>
+            </div>
+        </div>
+        
+        <!-- Main Content -->
+        <div class="main-content flex-1 overflow-auto">
+            <!-- Top Navigation -->
+            <header class="bg-white shadow-sm">
+                <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4 flex items-center justify-between">
+                    <h1 class="text-2xl font-bold text-gray-900">Панель управления</h1>
+<div class="flex items-center space-x-4">
+                        <button class="p-2 rounded-full text-gray-400 hover:text-gray-500 hover:bg-gray-100 focus:outline-none">
+                            <i data-feather="bell" class="h-5 w-5"></i>
+                        </button>
+                        <button class="p-2 rounded-full text-gray-400 hover:text-gray-500 hover:bg-gray-100 focus:outline-none">
+                            <i data-feather="help-circle" class="h-5 w-5"></i>
+                        </button>
+                        <button id="sidebar-toggle" class="p-2 rounded-full text-gray-400 hover:text-gray-500 hover:bg-gray-100 focus:outline-none md:hidden">
+                            <i data-feather="menu" class="h-5 w-5"></i>
+                        </button>
+                    </div>
+                </div>
+            </header>
+            
+            <!-- Content -->
+            <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
+                <!-- Stats -->
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+                    <div class="bg-white shadow rounded-lg overflow-hidden">
+                        <div class="px-4 py-5 sm:p-6">
+                            <div class="flex items-center">
+                                <div class="flex-shrink-0 bg-primary-100 rounded-md p-3">
+                                    <i data-feather="briefcase" class="h-6 w-6 text-primary-500"></i>
+                                </div>
+                                <div class="ml-5 w-0 flex-1">
+                                    <dt class="text-sm font-medium text-gray-500 truncate">Активные стажировки</dt>
+<dd class="flex items-baseline">
+                                        <div class="text-2xl font-semibold text-gray-900">12</div>
+                                        <div class="ml-2 flex items-baseline text-sm font-semibold text-green-600">
+                                            <i data-feather="arrow-up" class="h-4 w-4"></i>
+                                            <span class="sr-only">
+                                            Увеличилось на
+</span>
+                                            3 за последний месяц
+                                        </div>
+                                    </dd>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="bg-white shadow rounded-lg overflow-hidden">
+                        <div class="px-4 py-5 sm:p-6">
+                            <div class="flex items-center">
+                                <div class="flex-shrink-0 bg-green-100 rounded-md p-3">
+                                    <i data-feather="check-circle" class="h-6 w-6 text-green-500"></i>
+                                </div>
+                                <div class="ml-5 w-0 flex-1">
+                                    <dt class="text-sm font-medium text-gray-500 truncate">Заявки сегодня</dt>
+<dd class="flex items-baseline">
+                                        <div class="text-2xl font-semibold text-gray-900">17</div>
+                                        <div class="ml-2 flex items-baseline text-sm font-semibold text-green-600">
+                                            <i data-feather="arrow-up" class="h-4 w-4"></i>
+                                            <span class="sr-only">Увеличилась</span> 
+                                            5 за вчера
+                                        </div>
+                                    </dd>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="bg-white shadow rounded-lg overflow-hidden">
+                        <div class="px-4 py-5 sm:p-6">
+                            <div class="flex items-center">
+                                <div class="flex-shrink-0 bg-yellow-100 rounded-md p-3">
+                                    <i data-feather="users" class="h-6 w-6 text-yellow-500"></i>
+                                </div>
+                                <div class="ml-5 w-0 flex-1">
+                                    <dt class="text-sm font-medium text-gray-500 truncate">Новые кандидаты</dt>
+<dd class="flex items-baseline">
+                                        <div class="text-2xl font-semibold text-gray-900">24</div>
+                                        <div class="ml-2 flex items-baseline text-sm font-semibold text-red-600">
+                                            <i data-feather="arrow-down" class="h-4 w-4"></i>
+                                            <span class="sr-only">
+                                            Уменьшилось
+</span>
+                                            2 за последнюю неделю
+                                        </div>
+                                    </dd>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="bg-white shadow rounded-lg overflow-hidden">
+                        <div class="px-4 py-5 sm:p-6">
+                            <div class="flex items-center">
+                                <div class="flex-shrink-0 bg-blue-100 rounded-md p-3">
+                                    <i data-feather="calendar" class="h-6 w-6 text-blue-500"></i>
+                                </div>
+                                <div class="ml-5 w-0 flex-1">
+                                    <dt class="text-sm font-medium text-gray-500 truncate">Собеседования сегодня</dt>
+<dd class="flex items-baseline">
+                                        <div class="text-2xl font-semibold text-gray-900">3</div>
+                                        <div class="ml-2 flex items-baseline text-sm font-semibold text-green-600">
+                                            <i data-feather="arrow-up" class="h-4 w-4"></i>
+                                            <span class="sr-only">Увеличилось</span>
+                                            1 за вчера
+                                        </div>
+                                    </dd>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Recent Applications -->
+                <div class="mt-8">
+                    <div class="flex items-center justify-between mb-6">
+                        <h2 class="text-lg font-medium text-gray-900">Последние заявки</h2>
+                        <a href="#" class="text-sm font-medium text-primary-500 hover:text-primary-700">Все</a>
+</div>
+                    
+                    <div class="bg-white shadow overflow-hidden sm:rounded-lg">
+                        <div class="overflow-x-auto">
+                            <table class="min-w-full divide-y divide-gray-200">
+                                <thead class="bg-gray-50">
+                                    <tr>
+                                        <th scope="col" class="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider">Кандидат</th>
+                                        <th scope="col" class="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider">Позиция</th>
+                                        <th scope="col" class="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider">Подана</th>
+                                        <th scope="col" class="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider">Статус</th>
+<th scope="col" class="relative px-6 py-3">
+                                            <span class="sr-only">Actions</span>
+                                        </th>
+                                    </tr>
+                                </thead>
+                                <tbody class="bg-white divide-y divide-gray-200">
+                                    <tr class="hover:bg-gray-50">
+                                        <td class="px-6 py-4 whitespace-nowrap">
+                                            <div class="flex items-center">
+                                                <div class="flex-shrink-0 h-10 w-10">
+                                                    <img class="h-10 w-10 rounded-full" src="http://file:///C:/Users/nelliot/Downloads/person-svgrepo-com.svg" alt="">
+                                                </div>
+                                                <div class="ml-4">
+                                                    <div class="text-sm font-medium text-gray-900">Олег Иванов</div>
+                                                    <div class="text-sm text-gray-500">oleg.ivanov@yandex.ru</div>
+</div>
+                                            </div>
+                                        </td>
+                                        <td class="px-6 py-4 whitespace-nowrap">
+                                            <div class="text-sm text-gray-900">Маркетинг</div>
+                                            <div class="text-sm text-gray-500">Лето 2025 </div>
+                                        </td>
+                                        <td class="px-6 py-4 whitespace-nowrap text-sm text-gray-500">
+                                            2 часа назад
+                                        </td>
+                                        <td class="px-6 py-4 whitespace-nowrap">
+                                            <span class="px-2 inline-flex text-xs leading-5 font-semibold rounded-full bg-green-100 text-green-800">
+                                                Новая
+                                            </span>
+                                        </td>
+                                        <td class="px-6 py-4 whitespace-nowrap text-right text-sm font-medium">
+                                            <a href="#" class="text-primary-500 hover:text-primary-700"><i data-feather="eye" class="h-4 w-4"></i></a>
+                                        </td>
+                                    </tr>
+                                    <tr class="hover:bg-gray-50">
+                                        <td class="px-6 py-4 whitespace-nowrap">
+                                            <div class="flex items-center">
+                                                <div class="flex-shrink-0 h-10 w-10">
+                                                    <img class="h-10 w-10 rounded-full" src="http://static.photos/people/200x200/9" alt="">
+                                                </div>
+                                                <div class="ml-4">
+                                                    <div class="text-sm font-medium text-gray-900">Дмитрий Петров</div>
+                                                    <div class="text-sm text-gray-500">dmitry.petrov@yandex.ru</div>
+</div>
+                                            </div>
+                                        </td>
+                                        <td class="px-6 py-4 whitespace-nowrap">
+                                            <div class="text-sm text-gray-900">Разработчик ПО</div>
+                                            <div class="text-sm text-gray-500">Осень 2025</div>
+                                        </td>
+                                        <td class="px-6 py-4 whitespace-nowrap text-sm text-gray-500">
+                                            5 часов назад
+                                        </td>
+                                        <td class="px-6 py-4 whitespace-nowrap">
+                                            <span class="px-2 inline-flex text-xs leading-5 font-semibold rounded-full bg-yellow-100 text-yellow-800">
+                                                На Рассмотрении
+                                            </span>
+                                        </td>
+                                        <td class="px-6 py-4 whitespace-nowrap text-right text-sm font-medium">
+                                            <a href="#" class="text-primary-500 hover:text-primary-700"><i data-feather="eye" class="h-4 w-4"></i></a>
+                                        </td>
+                                    </tr>
+                                    <tr class="hover:bg-gray-50">
+                                        <td class="px-6 py-4 whitespace-nowrap">
+                                            <div class="flex items-center">
+                                                <div class="flex-shrink-0 h-10 w-10">
+                                                    <img class="h-10 w-10 rounded-full" src="http://static.photos/people/200x200/10" alt="">
+                                                </div>
+                                                <div class="ml-4">
+                                                    <div class="text-sm font-medium text-gray-900">Сергей Смирнов</div>
+                                                    <div class="text-sm text-gray-500">sergey.smirnov@yandex.ru</div>
+</div>
+                                            </div>
+                                        </td>
+                                        <td class="px-6 py-4 whitespace-nowrap">
+                                            <div class="text-sm text-gray-900">Финансирование </div>
+                                            <div class="text-sm text-gray-500">Лето 2025</div>
+                                        </td>
+                                        <td class="px-6 py-4 whitespace-nowrap text-sm text-gray-500">
+                                            1 день назад
+                                        </td>
+                                        <td class="px-6 py-4 whitespace-nowrap">
+                                            <span class="px-2 inline-flex text-xs leading-5 font-semibold rounded-full bg-blue-100 text-blue-800">
+                                                Собеседование перенесено
+                                            </span>
+                                        </td>
+                                        <td class="px-6 py-4 whitespace-nowrap text-right text-sm font-medium">
+                                            <a href="#" class="text-primary-500 hover:text-primary-700"><i data-feather="eye" class="h-4 w-4"></i></a>
+                                        </td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Upcoming Interviews -->
+                <div class="mt-8">
+                    <div class="flex items-center justify-between mb-6">
+                        <h2 class="text-lg font-medium text-gray-900">Предстоящие собеседования</h2>
+                        <a href="#" class="text-sm font-medium text-primary-500 hover:text-primary-700">Календарь</a>
+</div>
+                    
+                    <div class="bg-white shadow overflow-hidden sm:rounded-lg">
+                        <ul class="divide-y divide-gray-200">
+                            <li class="px-6 py-4 hover:bg-gray-50">
+                                <div class="flex items-center justify-between">
+                                    <div class="flex items-center">
+                                        <div class="flex-shrink-0 h-10 w-10">
+                                            <img class="h-10 w-10 rounded-full" src="http://static.photos/people/200x200/11" alt="">
+                                        </div>
+                                        <div class="ml-4">
+                                            <div class="text-sm font-medium text-gray-900">Елена Кузнецова</div>
+<div class="text-sm text-gray-500">Кандидат на стажировку дизайнера</div>
+</div>
+                                    </div>
+                                    <div class="flex items-center">
+                                        <div class="text-sm text-gray-500 mr-4">
+                                            <i data-feather="calendar" class="h-4 w-4 inline mr-1"></i>
+                                            Сегодня, 14:00
+                                        </div>
+                                            <button class="inline-flex items-center px-3 py-1 border border-transparent text-xs font-medium rounded-full shadow-sm text-white bg-primary-500 hover:bg-primary-600">
+                                            Начать собеседование
+</button>
+                                    </div>
+                                </div>
+                            </li>
+                            <li class="px-6 py-4 hover:bg-gray-50">
+                                <div class="flex items-center justify-between">
+                                    <div class="flex items-center">
+                                        <div class="flex-shrink-0 h-10 w-10">
+                                            <img class="h-10 w-10 rounded-full" src="http://static.photos/people/200x200/12" alt="">
+                                        </div>
+                                        <div class="ml-4">
+                                            <div class="text-sm font-medium text-gray-900">Иван Соколов</div>
+<div class="text-sm text-gray-500">Кандидат на инженерную стажировку</div>
+</div>
+                                    </div>
+                                    <div class="flex items-center">
+                                        <div class="text-sm text-gray-500 mr-4">
+                                            <i data-feather="calendar" class="h-4 w-4 inline mr-1"></i>
+                                            Завтра, 10:30
+                                        </div>
+                                        <button class="inline-flex items-center px-3 py-1 border border-transparent text-xs font-medium rounded-full shadow-sm text-white bg-primary-500 hover:bg-primary-600">
+                                            Начать собеседование
+                                        </button>
+                                    </div>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </main>
+        </div>
+    </div>
+
+    <script>
+        feather.replace();
+        
+        // Toggle sidebar on mobile
+        document.addEventListener('DOMContentLoaded', function() {
+            const sidebarToggle = document.getElementById('sidebar-toggle');
+            const sidebar = document.querySelector('.sidebar');
+            
+            sidebarToggle.addEventListener('click', function() {
+                sidebar.classList.toggle('hidden');
+            });
+            
+            // Toggle sidebar collapse
+            const sidebarCollapseButton = document.createElement('button');
+            sidebarCollapseButton.innerHTML = '<i data-feather="chevron-left" class="h-5 w-5"></i>';
+            sidebarCollapseButton.className = 'hidden md:block absolute -right-3 top-4 bg-white rounded-full shadow-md p-1 border border-gray-200 text-gray-500 hover:text-gray-700';
+            sidebarCollapseButton.addEventListener('click', function() {
+                sidebar.classList.toggle('collapsed');
+            });
+            
+            const sidebarContainer = document.querySelector('.sidebar');
+            sidebarContainer.appendChild(sidebarCollapseButton);
+            feather.replace();
+            
+            // Update icon when collapsed
+            sidebar.addEventListener('transitionend', function() {
+                if (sidebar.classList.contains('collapsed')) {
+                    sidebarCollapseButton.innerHTML = '<i data-feather="chevron-right" class="h-5 w-5"></i>';
+                } else {
+                    sidebarCollapseButton.innerHTML = '<i data-feather="chevron-left" class="h-5 w-5"></i>';
+                }
+                feather.replace();
+            });
+        });
+    </script>
+</body>
+</html>

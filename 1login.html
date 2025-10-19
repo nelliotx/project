@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Вход | Технополис Москва</title>
+<link rel="icon" type="image/x-icon" href="/static/favicon.ico">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/feather-icons"></script>
+    <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: {
+                            DEFAULT: '#D00E46',
+                            100: '#FFE5ED',
+                            200: '#FFB2C9',
+                            300: '#FF7FA5',
+                            400: '#FF4C81',
+                            500: '#D00E46',
+                            600: '#A60B37',
+                            700: '#7D0829',
+                            800: '#53051B',
+                            900: '#2A030D',
+                        },
+                        secondary: {
+                            DEFAULT: '#4D4D4F',
+                            100: '#F2F2F2',
+                            200: '#D9D9D9',
+                            300: '#BFBFBF',
+                            400: '#A6A6A6',
+                            500: '#4D4D4F',
+                            600: '#3D3D3F',
+                            700: '#2E2E2F',
+                            800: '#1F1F1F',
+                            900: '#0F0F0F',
+                        },
+                        accent: {
+                            DEFAULT: '#FFFFFF',
+                            100: '#FFFFFF',
+                            200: '#FFFFFF',
+                            300: '#FFFFFF',
+                            400: '#FFFFFF',
+                            500: '#FFFFFF',
+                            600: '#E6E6E6',
+                            700: '#CCCCCC',
+                            800: '#B3B3B3',
+                            900: '#999999',
+                        }
+},
+                    fontFamily: {
+                        'tt-moscow': ['"TT Moscow"', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        @font-face {
+            font-family: 'TT Moscow';
+            src: url('https://fonts.cdnfonts.com/css/tt-moscow');
+            font-weight: 300;
+            font-style: normal;
+        }
+        @font-face {
+            font-family: 'TT Moscow';
+            src: url('https://fonts.cdnfonts.com/css/tt-moscow');
+            font-weight: 400;
+            font-style: normal;
+        }
+        @font-face {
+            font-family: 'TT Moscow';
+            src: url('https://fonts.cdnfonts.com/css/tt-moscow');
+            font-weight: 700;
+            font-style: normal;
+        }
+        body {
+            font-family: 'TT Moscow', sans-serif;
+        }
+        .logo-dots {
+            background-image: radial-gradient(circle, currentColor 1px, transparent 1px);
+            background-size: 8px 8px;
+        }
+    </style>
+</head>
+<body class="bg-gray-50 min-h-screen flex items-center justify-center">
+    <div class="w-full max-w-md">
+        <div class="bg-white rounded-xl shadow-xl overflow-hidden">
+            <div class="p-8">
+                <div class="flex justify-center mb-8">
+                    <div class="flex items-center">
+                        <img src="file:///C:/Users/nelliot/Downloads/2025-10-18_20-48-42.png" alt="Logo" class="h-8 w-auto mr-2">
+<span class="text-xl font-bold text-secondary-500"></span>
+</div>
+                </div>
+                <h2 class="text-2xl font-bold text-center text-secondary-800 mb-6">С возвращением</h2>
+<form class="space-y-6">
+                    <div>
+                        <label for="email" class="block text-sm font-medium text-gray-700 mb-1">Email</label>
+<div class="relative rounded-md shadow-sm">
+                            <div class="absolute inset-y-0 left-0 pl-3 flex items-center pointer-events-none">
+                                <i data-feather="mail" class="h-4 w-4 text-gray-400"></i>
+                            </div>
+                            <input id="email" name="email" type="email" autocomplete="email" required class="py-2 pl-10 block w-full border border-gray-300 rounded-md focus:ring-primary-500 focus:border-primary-500">
+                        </div>
+                    </div>
+
+                    <div>
+                        <label for="password" class="block text-sm font-medium text-gray-700 mb-1">Пароль</label>
+<div class="relative rounded-md shadow-sm">
+                            <div class="absolute inset-y-0 left-0 pl-3 flex items-center pointer-events-none">
+                                <i data-feather="lock" class="h-4 w-4 text-gray-400"></i>
+                            </div>
+                            <input id="password" name="password" type="password" autocomplete="current-password" required class="py-2 pl-10 block w-full border border-gray-300 rounded-md focus:ring-primary-500 focus:border-primary-500">
+                            <div class="absolute inset-y-0 right-0 pr-3 flex items-center">
+                                    <button type="button" class="text-gray-400 hover:text-gray-500" title="Показать/скрыть пароль">
+                                    <i data-feather="eye" class="h-4 w-4"></i>
+                                    </button>
+</div>
+                        </div>
+                    </div>
+
+                    <div class="flex items-center justify-between">
+                        <div class="flex items-center">
+                            <input id="remember-me" name="remember-me" type="checkbox" class="h-4 w-4 text-primary-500 focus:ring-primary-500 border-gray-300 rounded">
+                            <label for="remember-me" class="ml-2 block text-sm text-gray-700">Запомнить меня</label>
+</div>
+
+                        <div class="text-sm">
+                            <a href="#" class="font-medium text-primary-500 hover:text-primary-600">Забыли пароль?</a>
+                            <span class="text-gray-400 mx-1">|</span>
+                            <a href="#" class="font-medium text-primary-500 hover:text-primary-600">Не приходит код?</a>
+</div>
+                    </div>
+
+                    <div>
+                        <button type="submit" class="w-full flex justify-center py-2 px-4 border border-transparent rounded-md shadow-sm text-sm font-medium text-white bg-primary-500 hover:bg-primary-600 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-primary-500">
+                            Войти
+</button>
+                    </div>
+                </form>
+
+                <div class="mt-6">
+                    <div class="relative">
+                        <div class="absolute inset-0 flex items-center">
+                            <div class="w-full border-t border-gray-300"></div>
+                        </div>
+                        <div class="relative flex justify-center text-sm">
+                            <span class="px-2 bg-white text-gray-500">Или войти через</span>
+</div>
+                    </div>
+                    <div class="mt-6 grid grid-cols-3 gap-3">
+                        <div>
+                            <a href="#" class="w-full inline-flex justify-center py-2 px-4 border border-gray-300 rounded-md shadow-sm bg-white text-sm font-medium text-gray-500 hover:bg-gray-50">
+                                <i data-feather="mail" class="h-5 w-5" title="Войти через Яндекс"></i>
+                            </a>
+                        </div>
+                        <div>
+                            <a href="#" class="w-full inline-flex justify-center py-2 px-4 border border-gray-300 rounded-md shadow-sm bg-white text-sm font-medium text-gray-500 hover:bg-gray-50">
+                                <i data-feather="smartphone" class="h-5 w-5" title="Войти по СМС"></i>
+                            </a>
+                        </div>
+                        <div>
+                            <a href="#" class="w-full inline-flex justify-center py-2 px-4 border border-gray-300 rounded-md shadow-sm bg-white text-sm font-medium text-gray-500 hover:bg-gray-50">
+                                <i data-feather="user" class="h-5 w-5" title="Госуслуги"></i>
+                            </a>
+                        </div>
+                    </div>
+</div>
+                
+                <div class="mt-6 text-center">
+                    <p class="text-sm text-gray-600">
+                        Нет аккаунта? <a href="#" class="font-medium text-primary-500 hover:text-primary-600">Зарегистрироваться</a>
+</p>
+                </div>
+            </div>
+            
+            <div class="bg-gray-50 px-8 py-4 border-t border-gray-200 text-center">
+                    <p class="text-xs text-gray-500">
+                        Входя в систему, вы соглашаетесь с нашими <a href="#" class="font-medium text-gray-600 hover:text-gray-700">Условиями</a> и <a href="#" class="font-medium text-gray-600 hover:text-gray-700">Политикой конфиденциальности</a>.
+</p>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        feather.replace();
+        
+        // Toggle password visibility
+        document.addEventListener('DOMContentLoaded', function() {
+            const passwordInput = document.getElementById('password');
+            const toggleButton = document.querySelector('button[type="button"]');
+            const eyeIcon = toggleButton.querySelector('i');
+            
+            toggleButton.addEventListener('click', function() {
+                if (passwordInput.type === 'password') {
+                    passwordInput.type = 'text';
+                    eyeIcon.setAttribute('data-feather', 'eye-off');
+                } else {
+                    passwordInput.type = 'password';
+                    eyeIcon.setAttribute('data-feather', 'eye');
+                }
+                feather.replace();
+            });
+        });
+    </script>
+</body>
+</html>

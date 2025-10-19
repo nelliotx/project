@@ -1,0 +1,505 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Технополис Москва - Найди идеальную стажировку</title>
+<link rel="icon" type="image/x-icon" href="/static/favicon.ico">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/feather-icons"></script>
+    <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: {
+                            DEFAULT: '#D00E46',
+                            100: '#FFE5ED',
+                            200: '#FFB2C9',
+                            300: '#FF7FA5',
+                            400: '#FF4C81',
+                            500: '#D00E46',
+                            600: '#A60B37',
+                            700: '#7D0829',
+                            800: '#53051B',
+                            900: '#2A030D',
+                        },
+                        secondary: {
+                            DEFAULT: '#4D4D4F',
+                            100: '#F2F2F2',
+                            200: '#D9D9D9',
+                            300: '#BFBFBF',
+                            400: '#A6A6A6',
+                            500: '#4D4D4F',
+                            600: '#3D3D3F',
+                            700: '#2E2E2F',
+                            800: '#1F1F1F',
+                            900: '#0F0F0F',
+                        },
+                        accent: {
+                            DEFAULT: '#FFFFFF',
+                            100: '#FFFFFF',
+                            200: '#FFFFFF',
+                            300: '#FFFFFF',
+                            400: '#FFFFFF',
+                            500: '#FFFFFF',
+                            600: '#E6E6E6',
+                            700: '#CCCCCC',
+                            800: '#B3B3B3',
+                            900: '#999999',
+                        }
+},
+                    fontFamily: {
+                        'tt-moscow': ['"TT Moscow"', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        @font-face {
+            font-family: 'TT Moscow';
+            src: url('https://fonts.cdnfonts.com/css/tt-moscow');
+            font-weight: 300;
+            font-style: normal;
+        }
+        @font-face {
+            font-family: 'TT Moscow';
+            src: url('https://fonts.cdnfonts.com/css/tt-moscow');
+            font-weight: 400;
+            font-style: normal;
+        }
+        @font-face {
+            font-family: 'TT Moscow';
+            src: url('https://fonts.cdnfonts.com/css/tt-moscow');
+            font-weight: 700;
+            font-style: normal;
+        }
+        body {
+            font-family: 'TT Moscow', sans-serif;
+        }
+        .logo-dots {
+            background-image: radial-gradient(circle, currentColor 1px, transparent 1px);
+            background-size: 8px 8px;
+        }
+        .hero-gradient {
+            background: linear-gradient(135deg, rgba(204,0,0,0.1) 0%, rgba(255,255,255,1) 100%);
+        }
+    </style>
+</head>
+<body class="bg-gray-50">
+    <!-- Navigation -->
+    <nav class="bg-white shadow-md">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-16">
+                <div class="flex items-center">
+                    <div class="flex-shrink-0 flex items-center">
+                        <img src="file:///C:/Users/nelliot/Downloads/2025-10-18_20-48-42.png" alt="Logo" class="h-8 w-auto mr-2">
+<span class="text-xl font-bold text-secondary-500"></span>
+</div>
+                    <div class="hidden md:ml-6 md:flex md:space-x-8">
+                            <a href="#" class="border-primary-500 text-gray-900 inline-flex items-center px-1 pt-1 border-b-2 text-sm font-medium">
+                            Главная
+</a>
+                            <a href="#" class="border-transparent text-gray-500 hover:border-gray-300 hover:text-gray-700 inline-flex items-center px-1 pt-1 border-b-2 text-sm font-medium">
+                            Стажировки
+</a>
+                            <a href="#" class="border-transparent text-gray-500 hover:border-gray-300 hover:text-gray-700 inline-flex items-center px-1 pt-1 border-b-2 text-sm font-medium">
+                            Компании
+</a>
+                            <a href="#" class="border-transparent text-gray-500 hover:border-gray-300 hover:text-gray-700 inline-flex items-center px-1 pt-1 border-b-2 text-sm font-medium">
+                            Университеты
+</a>
+                    </div>
+                </div>
+                <div class="hidden md:flex items-center">
+                    <a href="#" class="text-gray-500 hover:text-gray-700 px-3 py-2 rounded-md text-sm font-medium">
+                        <i data-feather="log-in" class="w-4 h-4 mr-1"></i> Войти
+</a>
+                    <a href="#" class="ml-4 bg-primary-500 hover:bg-primary-600 text-white px-4 py-2 rounded-md text-sm font-medium">
+                        <i data-feather="user-plus" class="w-4 h-4 mr-1"></i> Регистрация
+</a>
+                </div>
+                <div class="-mr-2 flex items-center md:hidden">
+                    <button type="button" class="inline-flex items-center justify-center p-2 rounded-md text-gray-400 hover:text-gray-500 hover:bg-gray-100 focus:outline-none focus:ring-2 focus:ring-inset focus:ring-primary-500" aria-controls="mobile-menu" aria-expanded="false">
+                        <i data-feather="menu"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile menu, show/hide based on menu state. -->
+        <div class="md:hidden hidden" id="mobile-menu">
+            <div class="pt-2 pb-3 space-y-1">
+                <a href="#" class="bg-primary-50 border-primary-500 text-primary-700 block pl-3 pr-4 py-2 border-l-4 text-base font-medium">Home</a>
+                <a href="#" class="border-transparent text-gray-500 hover:bg-gray-50 hover:border-gray-300 hover:text-gray-700 block pl-3 pr-4 py-2 border-l-4 text-base font-medium">Internships</a>
+                <a href="#" class="border-transparent text-gray-500 hover:bg-gray-50 hover:border-gray-300 hover:text-gray-700 block pl-3 pr-4 py-2 border-l-4 text-base font-medium">Companies</a>
+                <a href="#" class="border-transparent text-gray-500 hover:bg-gray-50 hover:border-gray-300 hover:text-gray-700 block pl-3 pr-4 py-2 border-l-4 text-base font-medium">Universities</a>
+                <div class="pt-4 pb-3 border-t border-gray-200">
+                    <div class="space-y-1">
+                        <a href="#" class="block px-4 py-2 text-base font-medium text-gray-500 hover:text-gray-800 hover:bg-gray-100">Sign In</a>
+                        <a href="#" class="block px-4 py-2 text-base font-medium text-gray-500 hover:text-gray-800 hover:bg-gray-100">Register</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <div class="hero-gradient">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 md:py-24">
+            <div class="md:flex md:items-center md:justify-between">
+                <div class="md:w-1/2">
+                    <h1 class="text-4xl md:text-5xl font-bold text-secondary-800 leading-tight">
+                        Найди идеальную <span class="text-primary-500">стажировку</span> для своей карьеры
+</h1>
+                    <p class="mt-4 text-lg text-gray-600">
+                        Свяжись с ведущими компаниями и университетами, чтобы начать профессиональный путь с лучшими возможностями для стажировки.
+</p>
+                    <div class="mt-8 flex flex-col sm:flex-row gap-4">
+                        <a href="#" class="bg-primary-500 hover:bg-primary-600 text-white px-6 py-3 rounded-lg text-center font-medium shadow-md transition duration-300">
+                            Поиск стажировок
+</a>
+                        <a href="#" class="bg-white hover:bg-gray-100 text-secondary-700 px-6 py-3 rounded-lg text-center font-medium border border-gray-300 shadow-sm transition duration-300">
+                            Разместить вакансию
+</a>
+                    </div>
+                    <div class="mt-6 flex items-center">
+                        <div class="flex -space-x-2">
+                            <img class="inline-block h-10 w-10 rounded-full ring-2 ring-white" src="http://static.photos/people/200x200/1" alt="">
+                            <img class="inline-block h-10 w-10 rounded-full ring-2 ring-white" src="http://static.photos/people/200x200/2" alt="">
+                            <img class="inline-block h-10 w-10 rounded-full ring-2 ring-white" src="http://static.photos/people/200x200/3" alt="">
+                            <img class="inline-block h-10 w-10 rounded-full ring-2 ring-white" src="http://static.photos/people/200x200/4" alt="">
+                        </div>
+                        <div class="ml-4">
+                            <p class="text-sm text-gray-500">Присоединяйтесь к <span class="font-medium text-primary-500">1200+</span> компаниям и <span class="font-medium text-primary-500">15000+</span> студентам</p>
+</div>
+                    </div>
+                </div>
+                <div class="mt-12 md:mt-0 md:w-1/2 flex justify-center">
+                    <div class="relative w-full max-w-md">
+                        <div class="absolute -top-6 -left-6 w-32 h-32 bg-primary-100 rounded-full opacity-70"></div>
+                        <div class="absolute -bottom-6 -right-6 w-32 h-32 bg-accent-100 rounded-full opacity-70"></div>
+                        <div class="relative bg-white rounded-xl shadow-xl overflow-hidden">
+                            <img class="w-full h-auto" src="http://static.photos/office/640x360/1" alt="Team working together">
+                            <div class="p-6">
+                                <h3 class="text-lg font-medium text-secondary-800">Рекомендуемая стажировка</h3>
+                                <p class="mt-2 text-sm text-gray-600">Маркетинговый стажер в TechCorp</p>
+<div class="mt-4 flex items-center">
+                                    <span class="px-2 py-1 text-xs font-medium bg-primary-100 text-primary-800 rounded">Remote</span>
+                                    <span class="ml-2 px-2 py-1 text-xs font-medium bg-gray-100 text-gray-800 rounded">Part-time</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Featured Internships -->
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
+        <div class="text-center">
+                <h2 class="text-3xl font-bold text-secondary-800">Стажировки в вузах и колледжах 2024-2025</h2>
+                <p class="mt-4 text-lg text-gray-600 max-w-2xl mx-auto">
+                    Лучшие возможности для студентов от ведущих российских компаний и университетов.
+</p>
+</div>
+        <div class="mt-12 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+            <!-- Internship Card 1 -->
+            <div class="bg-white rounded-lg shadow-md overflow-hidden transition-transform duration-300 hover:shadow-lg hover:-translate-y-1">
+                <div class="h-40 bg-gradient-to-r from-primary-400 to-accent-500 relative">
+                    <div class="absolute top-4 left-4 bg-white p-2 rounded-md shadow-sm">
+                        <img class="h-8 w-auto" src="http://static.photos/technology/200x200/1" alt="Company logo">
+                    </div>
+                </div>
+                <div class="p-6">
+                    <div class="flex items-center justify-between">
+                        <h3 class="text-lg font-bold text-secondary-800">Разработка ПО и тестирование</h3>
+                        <span class="text-sm font-medium bg-primary-100 text-primary-800 px-2 py-1 rounded">IT</span>
+                    </div>
+                    <p class="mt-2 text-sm text-gray-600">ООО "Технологии Будущего"</p>
+                    <div class="mt-4 flex items-center text-sm text-gray-500">
+                        <i data-feather="map-pin" class="w-4 h-4 mr-1"></i>
+                        <span>Москва, ул. Ленинская, 10</span>
+                    </div>
+                    <div class="mt-4 flex items-center text-sm text-gray-500">
+                        <i data-feather="clock" class="w-4 h-4 mr-1"></i>
+                        <span>Июнь - Август 2024 • 3 месяца</span>
+                    </div>
+                    <div class="mt-6 flex justify-between items-center">
+                        <span class="text-sm font-medium text-primary-600">45 000 руб/месяц</span>
+                        <a href="#" class="text-sm font-medium text-primary-500 hover:text-primary-700">Подробнее →</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Internship Card 2 -->
+            <div class="bg-white rounded-lg shadow-md overflow-hidden transition-transform duration-300 hover:shadow-lg hover:-translate-y-1">
+                <div class="h-40 bg-gradient-to-r from-secondary-400 to-gray-500 relative">
+                    <div class="absolute top-4 left-4 bg-white p-2 rounded-md shadow-sm">
+                        <img class="h-8 w-auto" src="http://static.photos/finance/200x200/1" alt="Company logo">
+                    </div>
+                </div>
+                <div class="p-6">
+                    <div class="flex items-center justify-between">
+                        <h3 class="text-lg font-bold text-secondary-800">Финансовый анализ</h3>
+                        <span class="text-sm font-medium bg-green-100 text-green-800 px-2 py-1 rounded">Финансы</span>
+                    </div>
+                    <p class="mt-2 text-sm text-gray-600">ПАО "Финанс Групп"</p>
+                    <div class="mt-4 flex items-center text-sm text-gray-500">
+                        <i data-feather="map-pin" class="w-4 h-4 mr-1"></i>
+                        <span>Санкт-Петербург, Невский пр-т, 50</span>
+                    </div>
+                    <div class="mt-4 flex items-center text-sm text-gray-500">
+                        <i data-feather="clock" class="w-4 h-4 mr-1"></i>
+                        <span>Сентябрь - Декабрь 2024 • 4 месяца</span>
+                    </div>
+                    <div class="mt-6 flex justify-between items-center">
+                        <span class="text-sm font-medium text-primary-600">40 000 руб/месяц</span>
+                        <a href="#" class="text-sm font-medium text-primary-500 hover:text-primary-700">Подробнее →</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Internship Card 3 -->
+            <div class="bg-white rounded-lg shadow-md overflow-hidden transition-transform duration-300 hover:shadow-lg hover:-translate-y-1">
+                <div class="h-40 bg-gradient-to-r from-accent-400 to-yellow-500 relative">
+                    <div class="absolute top-4 left-4 bg-white p-2 rounded-md shadow-sm">
+                        <img class="h-8 w-auto" src="http://static.photos/health/200x200/1" alt="Company logo">
+                    </div>
+                </div>
+                <div class="p-6">
+                    <div class="flex items-center justify-between">
+                        <h3 class="text-lg font-bold text-secondary-800">Маркетинг и PR</h3>
+                        <span class="text-sm font-medium bg-blue-100 text-blue-800 px-2 py-1 rounded">Маркетинг</span>
+                    </div>
+                    <p class="mt-2 text-sm text-gray-600">ООО "Медиа Плюс"</p>
+                    <div class="mt-4 flex items-center text-sm text-gray-500">
+                        <i data-feather="map-pin" class="w-4 h-4 mr-1"></i>
+                        <span>Казань, ул. Пушкина, 15</span>
+                    </div>
+                    <div class="mt-4 flex items-center text-sm text-gray-500">
+                        <i data-feather="clock" class="w-4 h-4 mr-1"></i>
+                        <span>Январь - Июнь 2024 • 6 месяцев</span>
+                    </div>
+                    <div class="mt-6 flex justify-between items-center">
+                        <span class="text-sm font-medium text-primary-600">35 000 руб/месяц</span>
+                        <a href="#" class="text-sm font-medium text-primary-500 hover:text-primary-700">Подробнее →</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+<div class="mt-12 text-center">
+            <a href="#" class="inline-flex items-center px-6 py-3 border border-transparent text-base font-medium rounded-md shadow-sm text-white bg-primary-500 hover:bg-primary-600">
+                            Все стажировки
+<i data-feather="arrow-right" class="ml-2 w-4 h-4"></i>
+            </a>
+        </div>
+    </div>
+
+    <!-- How It Works -->
+    <div class="bg-secondary-50 py-16">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center">
+                <h2 class="text-3xl font-bold text-secondary-800">Как работает Технополис Москва</h2>
+<p class="mt-4 text-lg text-gray-600 max-w-2xl mx-auto">
+                    Простые шаги для соединения студентов с лучшими возможностями стажировки.
+</p>
+            </div>
+
+            <div class="mt-16 grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Step 1 -->
+                <div class="bg-white p-8 rounded-xl shadow-sm text-center">
+                    <div class="mx-auto flex items-center justify-center h-12 w-12 rounded-full bg-primary-100 text-primary-500">
+                        <span class="text-xl font-bold">1</span>
+                    </div>
+                        <h3 class="mt-6 text-lg font-medium text-secondary-800">Создайте профиль</h3>
+                        <p class="mt-2 text-base text-gray-600">
+                            Создайте профиль студента, университета или компании, чтобы начать.
+</p>
+                </div>
+
+                <!-- Step 2 -->
+                <div class="bg-white p-8 rounded-xl shadow-sm text-center">
+                    <div class="mx-auto flex items-center justify-center h-12 w-12 rounded-full bg-primary-100 text-primary-500">
+                        <span class="text-xl font-bold">2</span>
+                    </div>
+                        <h3 class="mt-6 text-lg font-medium text-secondary-800">Найдите или разместите вакансию</h3>
+                        <p class="mt-2 text-base text-gray-600">
+                            Ищите стажировки или размещайте свои предложения.
+</p>
+                </div>
+
+                <!-- Step 3 -->
+                <div class="bg-white p-8 rounded-xl shadow-sm text-center">
+                    <div class="mx-auto flex items-center justify-center h-12 w-12 rounded-full bg-primary-100 text-primary-500">
+                        <span class="text-xl font-bold">3</span>
+                    </div>
+                        <h3 class="mt-6 text-lg font-medium text-secondary-800">Связывайтесь и развивайтесь</h3>
+                        <p class="mt-2 text-base text-gray-600">
+                            Подавайте или получайте заявки, проводите собеседования и начинайте свой путь.
+</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Testimonials -->
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
+        <div class="text-center">
+                <h2 class="text-3xl font-bold text-secondary-800">Истории успеха</h2>
+                <p class="mt-4 text-lg text-gray-600 max-w-2xl mx-auto">
+                    Узнайте от студентов и компаний, которые добились успеха с помощью Технополис Москва.
+</p>
+        </div>
+
+        <div class="mt-16 grid grid-cols-1 lg:grid-cols-2 gap-8">
+            <!-- Testimonial 1 -->
+            <div class="bg-white p-8 rounded-xl shadow-md">
+                <div class="flex items-center">
+                    <img class="h-12 w-12 rounded-full" src="http://static.photos/people/200x200/5" alt="Student photo">
+                    <div class="ml-4">
+                        <h4 class="text-lg font-medium text-secondary-800">Александра Петрова</h4>
+                        <p class="text-sm text-gray-500">Студентка МГУ, IT-специальность</p>
+                    </div>
+                </div>
+                <p class="mt-4 text-gray-600">
+                            "Благодаря Технополис Москва я получила стажировку в ООО 'Технологии Будущего' как разработчик ПО. После стажировки меня приняли на постоянную работу с зарплатой выше рынка!"
+</p>
+                <div class="mt-4 flex">
+                    <i data-feather="star" class="w-4 h-4 text-yellow-400 fill-current"></i>
+                    <i data-feather="star" class="w-4 h-4 text-yellow-400 fill-current"></i>
+                    <i data-feather="star" class="w-4 h-4 text-yellow-400 fill-current"></i>
+                    <i data-feather="star" class="w-4 h-4 text-yellow-400 fill-current"></i>
+                    <i data-feather="star" class="w-4 h-4 text-yellow-400 fill-current"></i>
+                </div>
+            </div>
+
+            <!-- Testimonial 2 -->
+            <div class="bg-white p-8 rounded-xl shadow-md">
+                <div class="flex items-center">
+                    <img class="h-12 w-12 rounded-full" src="http://static.photos/people/200x200/6" alt="HR photo">
+                    <div class="ml-4">
+                        <h4 class="text-lg font-medium text-secondary-800">Дмитрий Смирнов</h4>
+                        <p class="text-sm text-gray-500">HR-директор, ПАО "Финанс Групп"</p>
+                    </div>
+                </div>
+                <p class="mt-4 text-gray-600">
+                                "Через Технополис Москва мы нашли 3 отличных стажера в финансовый отдел. Особенно отметили аналитические навыки студентов ВШЭ. Платформа экономит нам до 40% времени на подбор!"
+</p>
+                <div class="mt-4 flex">
+                    <i data-feather="star" class="w-4 h-4 text-yellow-400 fill-current"></i>
+                    <i data-feather="star" class="w-4 h-4 text-yellow-400 fill-current"></i>
+                    <i data-feather="star" class="w-4 h-4 text-yellow-400 fill-current"></i>
+                    <i data-feather="star" class="w-4 h-4 text-yellow-400 fill-current"></i>
+                    <i data-feather="star" class="w-4 h-4 text-yellow-400 fill-current"></i>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Call to Action -->
+    <div class="bg-primary-500">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
+            <div class="md:flex md:items-center md:justify-between">
+                <div class="md:w-2/3">
+                    <h2 class="text-3xl font-bold text-white">Готовы найти новую возможность?</h2>
+                    <p class="mt-4 text-lg text-primary-100 max-w-2xl">
+                        Присоединяйтесь к тысячам студентов и компаний, уже использующих Технополис Москва для развития.
+</p>
+                </div>
+                <div class="mt-8 md:mt-0 md:w-1/3 flex justify-end">
+                    <a href="#" class="bg-white hover:bg-gray-100 text-primary-600 px-8 py-4 rounded-lg text-center font-bold shadow-md transition duration-300">
+                        Начать сейчас
+</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="bg-secondary-900 text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-8">
+                <div>
+                    <h3 class="text-sm font-semibold uppercase tracking-wider">InternSphere</h3>
+                    <div class="mt-4 space-y-4">
+                        <p class="text-sm text-gray-300">
+                            Соединяем студентов с лучшими возможностями для стажировок в Москве и области.
+</p>
+                        <div class="flex space-x-4">
+                            <a href="#" class="text-gray-300 hover:text-white">
+                                <i data-feather="facebook" class="w-5 h-5"></i>
+                            </a>
+                            <a href="#" class="text-gray-300 hover:text-white">
+                                <i data-feather="twitter" class="w-5 h-5"></i>
+                            </a>
+                            <a href="#" class="text-gray-300 hover:text-white">
+                                <i data-feather="linkedin" class="w-5 h-5"></i>
+                            </a>
+                            <a href="#" class="text-gray-300 hover:text-white">
+                                <i data-feather="instagram" class="w-5 h-5"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div>
+                    <h3 class="text-sm font-semibold uppercase tracking-wider">Для студентов</h3>
+<div class="mt-4 space-y-2">
+                        <a href="#" class="block text-sm text-gray-300 hover:text-white">Поиск стажировок</a>
+                        <a href="#" class="block text-sm text-gray-300 hover:text-white">Карьерные ресурсы</a>
+                        <a href="#" class="block text-sm text-gray-300 hover:text-white">Истории успеха</a>
+                        <a href="#" class="block text-sm text-gray-300 hover:text-white">Частые вопросы</a>
+</div>
+                </div>
+                <div>
+                    <h3 class="text-sm font-semibold uppercase tracking-wider">Для компаний</h3>
+<div class="mt-4 space-y-2">
+                        <a href="#" class="block text-sm text-gray-300 hover:text-white">Разместить стажировку</a>
+                        <a href="#" class="block text-sm text-gray-300 hover:text-white">Решения по подбору</a>
+                        <a href="#" class="block text-sm text-gray-300 hover:text-white">Цены</a>
+                        <a href="#" class="block text-sm text-gray-300 hover:text-white">Панель компании</a>
+</div>
+                </div>
+                <div>
+                    <h3 class="text-sm font-semibold uppercase tracking-wider">Для университетов</h3>
+<div class="mt-4 space-y-2">
+                        <a href="#" class="block text-sm text-gray-300 hover:text-white">Отправлять запросы</a>
+                        <a href="#" class="block text-sm text-gray-300 hover:text-white">Стать партнером</a>
+                        <a href="#" class="block text-sm text-gray-300 hover:text-white">Панель университета</a>
+                        <a href="#" class="block text-sm text-gray-300 hover:text-white">Поддержка</a>
+</div>
+                </div>
+            </div>
+            <div class="mt-12 border-t border-gray-700 pt-8 flex flex-col md:flex-row justify-between">
+                <p class="text-sm text-gray-400">
+                    &copy; 2023 Технополис Москва. Все права защищены.
+</p>
+                <div class="mt-4 md:mt-0 flex space-x-6">
+                        <a href="#" class="text-sm text-gray-400 hover:text-white">Политика конфиденциальности</a>
+                        <a href="#" class="text-sm text-gray-400 hover:text-white">Условия использования</a>
+                        <a href="#" class="text-sm text-gray-400 hover:text-white">Политика cookie</a>
+</div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        feather.replace();
+        
+        // Mobile menu toggle
+        document.addEventListener('DOMContentLoaded', function() {
+            const mobileMenuButton = document.querySelector('button[aria-controls="mobile-menu"]');
+            const mobileMenu = document.getElementById('mobile-menu');
+            
+            mobileMenuButton.addEventListener('click', function() {
+                const expanded = this.getAttribute('aria-expanded') === 'true';
+                this.setAttribute('aria-expanded', !expanded);
+                mobileMenu.classList.toggle('hidden');
+            });
+        });
+    </script>
+</body>
+</html>
